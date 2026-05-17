@@ -1,0 +1,4 @@
+Fixed sync retry failure caused by interrupted power recovery process during Edge Gateway transmission
+Improved local storage recovery logic to prevent data loss during offline synchronization states
+Updated connection validation checks before AWS cloud sync to ensure stable data transmission
+Added README explanation for sync maintenance branch
